@@ -38,8 +38,8 @@
     </head>
     <body>
         <div class="container">
-            <h1>Hello World</h1>
-            <p>from Magic Containers</p>
+            </h1>Geoptech SOlutions </h1>
+            <p>Build by Teamn</p>
         </div>
     </body>
 </html>
